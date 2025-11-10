@@ -1,0 +1,13 @@
+body {
+  font-family: 'Titillium Web', sans-serif;
+  margin: 0;
+  overflow: hidden;
+}
+
+.canvas{
+  height: 100vh;
+}
+
+.canvas:hover {
+  cursor: pointer;
+}
